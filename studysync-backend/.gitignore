@@ -1,0 +1,26 @@
+# --- dependencies -----------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- env / secrets ---------------------------------------------------------
+.env
+.env.local
+.env.*.local
+.env.production
+*.pem
+*.key
+
+# --- runtime / build output ------------------------------------------------
+uploads/*
+!uploads/.gitkeep
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# --- editor / OS -----------------------------------------------------------
+Thumbs.db
+*.swp
+*.swo
